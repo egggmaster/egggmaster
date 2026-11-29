@@ -30,9 +30,11 @@ Reach me at:
 ![CSS3](https://shields.io)
 ![Python](https://shields.io)
 ![C++](https://shields.io)
-![Lua / Luau](https://shields.io)
+![Vibe Coding](https://shields.io)
 ![GitHub](https://shields.io)
-![Vibecoding](https://shields.io)
+![Lua](https://shields.io)
+![Luau](https://shields.io)
+
 
 
 

@@ -19,13 +19,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-$$
-\Huge \textsf{
-  \color{#FF0000}{C}\color{#FF4000}{O}\color{#FF8000}{M}\color{#FFBF00}{P}\color{#FFFF00}{U}\color{#80FF00}{T}\color{#00FF00}{E}\color{#00FF80}{R}
-  \text{ }
-  \color{#00FFFF}{E}\color{#00BFFF}{N}\color{#0080FF}{G}\color{#0040FF}{I}\color{#0000FF}{N}\color{#4000FF}{E}\color{#8000FF}{E}\color{#BF00FF}{R}\color{#FF00FF}{I}\color{#FF0080}{N}\color{#FF0040}{G}
-}
-$$
+## COMPUTER ENGINEERING
 
 
 Hey, I like nerdy stuff!

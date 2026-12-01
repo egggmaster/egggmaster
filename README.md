@@ -1,4 +1,8 @@
 ## Yo!
+      |\      _,,,---,,_
+ZZZzz /,`.-'`'    -.  ;-;;,_
+     |,4-  ) )-,_. ,\ (  `'-'
+    '---''(_/--'  `-'\_)  
 
 <!--
 **egggmaster/egggmaster** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

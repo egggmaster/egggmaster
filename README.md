@@ -28,7 +28,8 @@ PS:I'm still a beginner :]
 Skillset:
 Python, C++
 
-<div class="tenor-gif-embed" data-postid="7983914979102453296" data-share-method="host" data-aspect-ratio="1.07792" data-width="100%"><a href="https://tenor.com/view/eggchan-unstable-smp-unstable-universe-wemmbu-gif-7983914979102453296">Eggchan Unstable Smp GIF</a>from <a href="https://tenor.com/search/eggchan-gifs">Eggchan GIFs</a></div> <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+![eggchan gif](https://c.tenor.com/bsyQX3ZSbjAAAAAC/tenor.gif)
+
 
 Reach me at:
 ~working on it!
